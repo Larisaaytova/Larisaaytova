@@ -1,25 +1,4 @@
-## Hi there 👋
-
-<!--
-**Larisaaytova/Larisaaytova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-Файл `github-profile-README.md` уже сохранён с Markdown-разметкой. Вот его содержимое:
-
-```markdown
-<div align="center">
-
-# Лариса Айтова
+﻿# Лариса Айтова
 
 **Консультант по государственным и муниципальным закупкам**
 
@@ -29,15 +8,13 @@ Here are some ideas to get you started:
 
 *Помогаю проходить закупки без ошибок, штрафов и лишнего стресса*
 
-</div>
-
 ---
 
 ## 👋 Обо мне
 
 > «Сложные процедуры становятся понятными, когда разложены по шагам».
 
-Более **10 лет** работаю с государственными и муниципальными закупками. Помогаю поставщикам и заказчикам пройти путь от изучения извещения до исполнения контракта — без лишних ошибок и переделок.
+Более **10 лет** работаю с государственными и муниципальным закупкам. Помогаю поставщикам и заказчикам пройти путь от изучения извещения до исполнения контракта — без лишних ошибок и переделок.
 
 Объясняю простым языком: какие требования важны, какие документы нужны, на что смотреть в сроках и какие риски есть у конкретной процедуры. Опираюсь на практику, а не на общие формулировки.
 
@@ -74,15 +51,8 @@ Here are some ideas to get you started:
 
 ## 📬 Связаться
 
-<div align="center">
-
 [![Написать на email](https://img.shields.io/badge/ajlarisa%40yandex.ru-%D0%BD%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C-c2410c?style=for-the-badge&labelColor=38383d)](mailto:ajlarisa@yandex.ru)
 
 **ajlarisa@yandex.ru**
 
-<sub>Открыта к консультациям · отвечаю в течение дня, пн–пт</sub>
-
-</div>
-```
-
-Если нужно, могу убрать HTML-теги (`<div align="center">` и `<sub>`) и оставить вариант на чистом Markdown.
+*Открыта к консультациям · отвечаю в течение дня, пн–пт*
